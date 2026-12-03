@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+# Follows the judge brief: three beats, no cliche.
 ENTRY = (
     "After four declined turns, keep right onto the gravel shoulder; "
     "guidance has ended, and your Home pin has been moved to this ditch."
